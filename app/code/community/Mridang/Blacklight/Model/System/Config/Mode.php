@@ -25,9 +25,10 @@ class Mridang_Blacklight_Model_System_Config_Mode
      * "HEADERS" mode, a X-Run-Coverage mode header must be sent along with the request e.g. for
      * use in automated acceptance testing
      *
+     * @param bool $withEmpty whether to prepend an empty option
      * @return array the options for the select
      */
-    public function toOptionArray()
+    public function toOptionArray($withEmpty)
     {
         return array(
             array(

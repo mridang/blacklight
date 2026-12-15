@@ -22,7 +22,7 @@ class Mridang_Blacklight_Block_Notices extends Mage_Core_Block_Template
     /**
      * Returns a boolean value indicating whether the notification banner should be shown or not
      *
-     * @return bool A value indicating the notification banner visibility
+     * @return string A value indicating the notification banner visibility
      */
     public function displayCoverageNotice()
     {

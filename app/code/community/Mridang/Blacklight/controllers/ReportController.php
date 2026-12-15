@@ -22,7 +22,7 @@ class Mridang_Blacklight_ReportController extends Mage_Core_Controller_Front_Act
      * Controller action which when visited finds all generated .cov files in the coverage output
      * directory and merges them to generate a humanized HTML report.
      */
-    public function viewAction()
+    public function showAction()
     {
         $path = Mage::getStoreConfig('mridang/settings/output_path');
         $merger = new SebastianBergmann\CodeCoverage\CodeCoverage;

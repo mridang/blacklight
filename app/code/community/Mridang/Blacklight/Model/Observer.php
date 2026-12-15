@@ -96,9 +96,10 @@ class Mridang_Blacklight_Model_Observer
      * checks for an running coverage instance and saves the coverage report
      *
      * @param Varien_Event_Observer $observer The observer event that is dispatched
+     * @param bool $force whether to save the report even when empty
      */
     public function hookToControllerActionPostDispatch(/** @noinspection PhpUnusedParameterInspection */
-        Varien_Event_Observer $observer)
+        Varien_Event_Observer $observer, $force)
     {
         if (empty($this->coverage)) {
             return;

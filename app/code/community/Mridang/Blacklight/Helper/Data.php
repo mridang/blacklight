@@ -22,7 +22,6 @@ class Mridang_Blacklight_Helper_Data extends Mage_Core_Helper_Abstract
     /* Constants used for the coverage driver configuration */
     const XDEBUG = 'xdebug';
     const HHVM = 'hhvm';
-    const PHPDBG = 'phpdbg';
     const AUTO = 'auto';
 
     /* Constants used for the coverage mode configuration */
@@ -31,16 +30,22 @@ class Mridang_Blacklight_Helper_Data extends Mage_Core_Helper_Abstract
     const COOKIE = 'cookie';
     const ON = 'on';
 
-    const XCOVER = 'X-Run-Coverage';
+    const XCOVER = 'X-Coverage';
     const XCOOKIE = 'X-Run-Coverage';
 
-    public function genUID($l = 7)
+    /**
+     * Generates a random identifier.
+     *
+     * @param string $l the length of the identifier
+     * @return int the identifier
+     */
+    public function genUID($l)
     {
         /** @noinspection SpellCheckingInspection */
         return substr(str_shuffle("0123456789abcdefghijklmnopqrstuvwxyz"), 0, $l);
     }
 
-    public function getReportName()
+    public function buildReportName()
     {
         return 'report_' . $this->genUID(7);
     }
